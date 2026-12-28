@@ -40,3 +40,6 @@ La password predefinita della pagina è **epinet-scanner**. È pubblica: sceglin
 - Con una VPN attiva (per esempio Tailscale) che ha una rotta verso la stessa rete, la pagina potrebbe non aprirsi.
 - Due schede sulla stessa rete avrebbero lo stesso indirizzo: cambia `HOSTNAME` nel file `.ino`.
 - Usalo solo su reti tue o che sei autorizzato a controllare.
+## Licenza
+
+Distribuito con licenza [MIT](LICENSE).
